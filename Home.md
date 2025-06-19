@@ -2,8 +2,10 @@
 
 ## 要求
 * 需要PHP扩展 ext-wxwork_finance_sdk 或者 ext-ffi，二选一
-* ext-wxwork_finance_sdk 安装详见: https://github.com/pangdahua/php7-wxwork-finance-sdk
-* ext-ffi PHP编译安装时 `—with-ffi`
+* 1. ext-wxwork_finance_sdk 安装详见: https://github.com/pangdahua/php7-wxwork-finance-sdk
+* 2. ext-ffi PHP编译安装时 `—with-ffi`
+
+> [安装PHP扩展教程 wxwork_finance_sdk、ffi](https://github.com/majiameng/wework-finance-sdk-php/wiki/installed-extension)
 
 ## 使用
 ```
@@ -11,8 +13,22 @@
 $corpConfig = [
     'corpid'       => 'xxxx',
     'secret'       => 'xxxx',
+    'path'         => '/tmp',//文件存储路径
     'private_keys' => [
         '密钥版本号' => '私钥',
+    ],
+];
+
+## 包配置
+$srcConfig = [
+    'default'   => 'php-ext',
+    'providers' => [
+        'php-ext' => [
+            'driver' => \tinymeng\WeWorkFinanceSDK\Provider\PHPExtProvider::class,
+        ],
+        'php-ffi' => [
+            'driver' => \tinymeng\WeWorkFinanceSDK\Provider\FFIProvider::class,
+        ],
     ],
 ];
 
