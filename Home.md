@@ -21,6 +21,7 @@
 * [使用文档](https://github.com/majiameng/wework-finance-sdk-php/wiki/Home)
 * [安装PHP扩展教程 wxwork_finance_sdk、ffi](https://github.com/majiameng/wework-finance-sdk-php/wiki/installed-extension)
 * [实例文件](https://github.com/majiameng/wework-finance-sdk-php/blob/master/example/wx.php)
+* [企业微信官方文档-获取会话内容](https://developer.work.weixin.qq.com/document/path/91774)
 
 **！！请先熟悉 企业微信 说明文档！！请具有基本的 debug 能力！！**
 
