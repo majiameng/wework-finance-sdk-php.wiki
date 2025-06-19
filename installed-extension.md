@@ -1,4 +1,4 @@
-### 安装php7-wxwork-finance-sdk
+## 一、安装php7-wxwork-finance-sdk
 
 #### 执行以下命令进行安装
 ```
@@ -31,3 +31,19 @@ extension=wxwork_finance_sdk.so
 ```
 ![image](https://github.com/user-attachments/assets/5da004df-0391-4e8f-a0a5-2a02fb9fc6ec)
 
+
+
+#### wxwork_finance_sdk常见问题
+
+> 1.如果出现php扩展安装后启动不了，或报错 wxwork_finance_sdk出现 free():invalid pointer Aborted (core dumped)
+[解决宝塔安装wxwork_finance_sdk出现free():invalid pointer Aborted (core dumped)
+](https://blog.csdn.net/qq_37639246/article/details/143293218?spm=1001.2014.3001.5501)
+
+> 2.部分因php版本不能使用wxwork_finance_sdk扩展请使用ffi扩展方式。
+
+> 3.部分php版本扩展安装成功实例化wxwork_finance_sdk类时报错 Segmentation fault (core dumped)
+[请下载php7-wxwork-finance-sdk 1.2.0版本] (https://github.com/pangdahua/php7-wxwork-finance-sdk/tree/1.2.0)
+
+## 二、安装ffi扩展
+
+#### ext-ffi PHP编译安装时 `—with-ffi` 
