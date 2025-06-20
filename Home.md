@@ -42,7 +42,7 @@ $corpConfig = [
 
 ## 包配置
 $srcConfig = [
-    'default'   => 'php-ext',
+    'default'   => 'php-ext',// 两种方式的切换
     'providers' => [
         'php-ext' => [
             'driver' => \tinymeng\WeWorkFinanceSDK\Provider\PHPExtProvider::class,
@@ -54,7 +54,7 @@ $srcConfig = [
 ];
 
 ## 1、实例化
-$sdk = MoChat\WeWorkFinanceSDK\WxFinanceSDK::init($corpConfig, $srcConfig);
+$sdk = \tinymeng\WeWorkFinanceSDK\WxFinanceSDK::init($corpConfig, $srcConfig);
 
 ## 获取聊天记录
 $chatData = $sdk->getDecryptChatData($seq, $limit);
