@@ -1,4 +1,9 @@
-## 一、安装php7-wxwork-finance-sdk
+# 需要PHP扩展（二选一）
+* ext-wxwork_finance_sdk（部分版本支持：亲测支持版本7.4、8.0）
+* ext-ffi （推荐）
+
+
+### 一、安装php7-wxwork-finance-sdk
 
 #### 执行以下命令进行安装
 ```
@@ -39,16 +44,16 @@ extension=wxwork_finance_sdk.so
 
 > 1.1 建议在编译安装php-7.4.28时加上“--disable-intl”，去掉“--enable-intl”，然后优先安装wxwork_finance_sdk，再安装swoole。
 
-> 2.2 [解决宝塔安装wxwork_finance_sdk出现free():invalid pointer Aborted (core dumped)
+> 1.2 [解决宝塔安装wxwork_finance_sdk出现free():invalid pointer Aborted (core dumped)
 ](https://blog.csdn.net/qq_37639246/article/details/143293218?spm=1001.2014.3001.5501)
 
 
-> 2.部分因php版本不能使用wxwork_finance_sdk扩展请使用ffi扩展方式。
-
-> 3.部分php版本扩展安装成功实例化wxwork_finance_sdk类时报错 Segmentation fault (core dumped)
+> 2.部分php版本扩展安装成功实例化wxwork_finance_sdk类时报错 Segmentation fault (core dumped)
 [请下载php7-wxwork-finance-sdk 1.2.0版本] (https://github.com/pangdahua/php7-wxwork-finance-sdk/tree/1.2.0)
 
-## 二、安装ffi扩展
+> 3.部分因php版本不能使用wxwork_finance_sdk扩展请使用ffi扩展方式。
+
+### 二、安装ffi扩展
 
 #### ext-ffi PHP编译安装时 `--with-ffi` 
 
