@@ -51,3 +51,8 @@ extension=wxwork_finance_sdk.so
 ## 二、安装ffi扩展
 
 #### ext-ffi PHP编译安装时 `--with-ffi` 
+
+修改php.ini 找到或添加以下行：
+```
+ffi.enable=true
+```
