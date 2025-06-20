@@ -12,8 +12,9 @@
 
 ## 使用要求
 * 需要PHP扩展 ext-wxwork_finance_sdk 或者 ext-ffi，二选一
-* 1. ext-wxwork_finance_sdk 安装详见: https://github.com/pangdahua/php7-wxwork-finance-sdk
-* 2. ext-ffi PHP编译安装时 `—with-ffi`
+* 1.ext-wxwork_finance_sdk 安装详见: https://github.com/pangdahua/php7-wxwork-finance-sdk
+* 2.ext-ffi PHP编译安装时 `—with-ffi`
+* [安装PHP扩展教程 wxwork_finance_sdk、ffi](https://github.com/majiameng/wework-finance-sdk-php/wiki/installed-extension)
 
 
 ## 您可以在网站上找到tinymeng/wework-finance-sdk。查看“使用文档”页面以获取快速概述。
