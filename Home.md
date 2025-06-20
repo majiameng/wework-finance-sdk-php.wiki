@@ -70,6 +70,12 @@ $medium = $sdk->getDownloadMediaData($object, $msgType)
 
 * php ./example/wx.php
 
+## 聊天记录、媒体资源如下
+
+![image](https://github.com/user-attachments/assets/9a1abda2-5912-4240-b2dc-6923497c01a6)
+
+![1750413252318](https://github.com/user-attachments/assets/618651d6-b358-4c39-9155-0729b1dae43c)
+
 
 ## FFI 预加载
 * 可自己行修改 php-ffi.driver，独立C的头文件到 `opcache.preload`
