@@ -36,8 +36,10 @@ extension=wxwork_finance_sdk.so
 #### wxwork_finance_sdk常见问题
 
 > 1.如果出现php扩展安装后启动不了，或报错 wxwork_finance_sdk出现 free():invalid pointer Aborted (core dumped)
-建议在编译安装php-7.4.28时加上“--disable-intl”，去掉“--enable-intl”，然后优先安装wxwork_finance_sdk，再安装swoole。
-[解决宝塔安装wxwork_finance_sdk出现free():invalid pointer Aborted (core dumped)
+
+> 1.1 建议在编译安装php-7.4.28时加上“--disable-intl”，去掉“--enable-intl”，然后优先安装wxwork_finance_sdk，再安装swoole。
+
+> 2.2 [解决宝塔安装wxwork_finance_sdk出现free():invalid pointer Aborted (core dumped)
 ](https://blog.csdn.net/qq_37639246/article/details/143293218?spm=1001.2014.3001.5501)
 
 
