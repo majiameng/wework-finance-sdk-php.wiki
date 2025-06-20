@@ -28,6 +28,10 @@
 
 欢迎 Star，欢迎 PR！
 
+## 安装
+```
+composer require tinymeng/wework-finance-sdk
+```
 
 ## 使用
 ```
