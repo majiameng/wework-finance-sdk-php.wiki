@@ -40,11 +40,17 @@ $corpConfig = [
     'private_keys' => [
         '密钥版本号' => '私钥',
     ],
+    /**
+     * includePath（使用php-ffi扩展时）
+     * 可选 ：默认使用组件内SDK（默认SDK只支持Liunx），如果想使用其他版本SDK，请填写对应SDK路径
+     * 官网下载SDK https://developer.work.weixin.qq.com/document/path/91774
+     */
+    'includePath' => '',
 ];
 
 ## 包配置
 $srcConfig = [
-    'default'   => 'php-ext',// 两种方式的切换
+    'default'   => 'php-ext',// 两种方式的切换： php-ext 或 php-ffi
     'providers' => [
         'php-ext' => [
             'driver' => \tinymeng\WeWorkFinanceSDK\Provider\PHPExtProvider::class,
