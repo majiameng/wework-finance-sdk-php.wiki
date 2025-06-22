@@ -1,9 +1,11 @@
 # 需要PHP扩展（二选一）
-* ext-wxwork_finance_sdk（部分版本支持：亲测支持版本7.4、8.0）  扩展git: https://github.com/pangdahua/php7-wxwork-finance-sdk
+* ext-wxwork_finance_sdk（部分版本支持：亲测支持版本7.4、8.0）
 * ext-ffi （推荐）
 
 
 ### 一、安装php7-wxwork-finance-sdk
+
+扩展下载地址: https://github.com/pangdahua/php7-wxwork-finance-sdk
 
 #### 执行以下命令进行安装
 ```
